@@ -70,10 +70,10 @@ mvn clean compile exec:java -Dexec.mainClass="ru.aston.team.one.sortingapp.Main"
 
 👥 Команда
 Проект разработан командой:
-[Тимошенко Алексей] — [Team Lead/Классы: CustomList, JsonSaver, ConsoleInput, ConsoleProvider, OccurrenceCounter]
-[Ветров Данила] — [Java Developer/Классы: Service, StudentInput, Student, FileProvider, AverageScoreSort]
-[Тутов Аскерби] — [Java Developer/Классы: Main, ConsolePrinter, GeneratedProvider, EvenRecordBookNumberSort]
-[Сафин Роман] — [Java Developer/Классы: Repository, GroupNumberSort]
-[Белеванцев Александр] — [Java Developer/Классы: RecordBookNumberSort]
+ [Тимошенко Алексей] — [Team Lead/Классы: CustomList, JsonSaver, ConsoleInput, ConsoleProvider, OccurrenceCounter]
+ [Ветров Данила] — [Java Developer/Классы: Service, StudentInput, Student, FileProvider, AverageScoreSort]
+ [Тутов Аскерби] — [Java Developer/Классы: Main, ConsolePrinter, GeneratedProvider, EvenRecordBookNumberSort]
+ [Сафин Роман] — [Java Developer/Классы: Repository, GroupNumberSort]
+ [Белеванцев Александр] — [Java Developer/Классы: RecordBookNumberSort]
 
 Проект создан в учебных целях. Все совпадения с реальными студентами случайны. 😉
