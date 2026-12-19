@@ -1,5 +1,7 @@
 # Архитектура проекта SortingApp
 
+> **Навигация:** [Главная](../README.md) · [Задачи](tasks/README.md) · [Процесс команды](team-process.md)
+
 ## Схема
 
 ![Схема архитектуры SortingApp](images/architecture-scheme.png)
